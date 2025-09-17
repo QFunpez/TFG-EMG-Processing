@@ -1,0 +1,3 @@
+This repository contains a Python script to process and analyze electromyography (EMG) signals collected with the mDurance device during elbow flexion-extension movements performed with two upper-limb exoskeletons: the commercial Armeo Spring and the low-cost POWERUP.
+
+Signals are filtered, DC-offset removed, rectified, converted to an RMS envelope, normalized to maximum voluntary contraction (defined as the maximum RMS observed across MVC flexion and extension tests), and expressed as %MVC. Results are shown in a table which reports the group mean (%MVC) +/- standard deviation for each Device x Muscle x Velocity combination. The participant means are also printed alongside the table.
